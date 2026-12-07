@@ -23,4 +23,4 @@ END_NUM=$(($START+($SLURM_ARRAY_TASK_ID) * $N_PER_JOB-1))
 echo This is task $SLURM_ARRAY_TASK_ID, which will do runs from $START_NUM to $END_NUM
 
 source /pbs/home/c/cpayerne/setup_mydesc.sh
-python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis/compute_model.py $N_Z_BIN $N_M_BIN $START_NUM $END_NUM
+python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/jobs/compute_model.py $N_Z_BIN $N_M_BIN $START_NUM $END_NUM

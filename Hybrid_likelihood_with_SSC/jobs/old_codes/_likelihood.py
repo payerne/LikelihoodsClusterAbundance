@@ -12,7 +12,7 @@ import h5py, glob
 import emcee
 import _planck_erosita_spt_samples as _samples
 
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/modules/')
 import covariance as covar
 import utils
 import pandas as pd

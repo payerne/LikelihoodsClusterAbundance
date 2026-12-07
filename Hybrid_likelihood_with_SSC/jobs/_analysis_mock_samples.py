@@ -1,6 +1,6 @@
 import numpy as np
 import sys
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/modules/')
 import PINOCCHIO_cat
 
 where_cat = '/sps/lsst/users/cpayerne/1000xsimulations/1000_simulations/afumagalli/catalogs/plc_14/*'

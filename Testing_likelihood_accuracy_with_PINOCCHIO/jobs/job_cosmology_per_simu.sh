@@ -21,6 +21,6 @@ echo startof $ID
 # Print the task and run range
 
 source /pbs/home/c/cpayerne/setup_mydesc.sh
-python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis/compute_posteriors_per_simu.py $N_Z_BIN $N_M_BIN MPG $ID
+python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/jobs/compute_posteriors_per_simu.py $N_Z_BIN $N_M_BIN MPG $ID
 
 

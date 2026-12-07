@@ -1,6 +1,6 @@
 import numpy as np
 import sys
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/modules/')
 import PINOCCHIO_cat
 where_samples = '/pbs/throng/lsst/users/cpayerne/ClusterLikelihoods_data/SPT_eRosita_Planck/'
 analysis_name = ['spt', 'planck', 'erosita', 'pinocchio',]

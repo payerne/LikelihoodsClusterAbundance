@@ -4,7 +4,7 @@ from tqdm.auto import tqdm, trange
 import pyccl as ccl
 import sys
 from astropy.table import Table
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/modules/')
 import abundance as cl_count
 import utils
 import edit
@@ -12,7 +12,7 @@ n_z_bin, n_m_bin = int(sys.argv[1]), int(sys.argv[2])
 start, end =int(sys.argv[3]), int(sys.argv[4])
 def binning(corner): return [[corner[i],corner[i+1]] for i in range(len(corner)-1)]
 
-param_samples = edit.load_pickle('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis/proposal_Oms8_sup_5e14Msun.pkl')
+param_samples = edit.load_pickle('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/jobs/proposal_Oms8_sup_5e14Msun.pkl')
 pos = np.array([np.array(param_samples['Om']), np.array(param_samples['s8'])]).T
 indexes=np.arange(start, end)
 #resize positions

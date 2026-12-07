@@ -11,9 +11,9 @@
 #SBATCH --array=0-9
 
 source /pbs/home/c/cpayerne/setup_mydesc.sh
-python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis_unbinned_SSC/compute_likelihood_unbinned_mock_samples.py hybrid_garrell varying_nbins_hybrid $SLURM_ARRAY_TASK_ID
+python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/jobs/compute_likelihood_unbinned_mock_samples.py hybrid_garrell varying_nbins_hybrid $SLURM_ARRAY_TASK_ID
 
-#python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis_unbinned_SSC/compute_likelihood_unbinned_mock_samples.py standard_unbinned standard_unbinned 0
+#python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/jobs/compute_likelihood_unbinned_mock_samples.py standard_unbinned standard_unbinned 0
 
 
 

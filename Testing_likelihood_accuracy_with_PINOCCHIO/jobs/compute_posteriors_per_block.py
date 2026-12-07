@@ -3,7 +3,7 @@ import sys, time, glob
 import pyccl as ccl
 def binning(corner): return [[corner[i],corner[i+1]] for i in range(len(corner)-1)]
 from astropy.table import Table
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/modules/')
 import importance_sampling as Oms8
 import abundance as cl_count
 import covariance as covar

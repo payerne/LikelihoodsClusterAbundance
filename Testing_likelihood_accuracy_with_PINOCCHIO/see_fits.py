@@ -1,7 +1,7 @@
 import sys, glob
 import numpy as np
 from astropy.table import Table
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Testing_likelihood_accuracy_with_PINOCCHIO/modules/')
 import utils
 import edit
 

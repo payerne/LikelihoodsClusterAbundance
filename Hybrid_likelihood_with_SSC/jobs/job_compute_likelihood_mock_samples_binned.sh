@@ -14,6 +14,6 @@ ID=$( $SLURM_ARRAY_TASK_ID )
 INDEX=$(($SLURM_ARRAY_TASK_ID))
 
 source /pbs/home/c/cpayerne/setup_mydesc.sh
-python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/pinocchio_analysis_unbinned_SSC/compute_likelihood_binned_mock_samples.py binned_gaussian  $INDEX 
+python /pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/jobs/compute_likelihood_binned_mock_samples.py binned_gaussian  $INDEX 
 
 

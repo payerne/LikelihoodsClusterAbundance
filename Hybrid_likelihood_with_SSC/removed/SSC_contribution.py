@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import scipy
 def binning(corner): return [[corner[i],corner[i+1]] for i in range(len(corner)-1)]
 import unbinned_likelihood
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/modules/')
 import covariance as covar
 import utils
 import pandas as pd
