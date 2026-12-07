@@ -12,7 +12,7 @@ import sys
 sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/modules')
 import covariance
 
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC')
 import unbinned_model as ub
 import unbinned_likelihood
 

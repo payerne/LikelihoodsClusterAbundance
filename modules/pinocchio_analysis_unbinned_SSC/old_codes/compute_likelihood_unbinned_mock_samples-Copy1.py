@@ -18,7 +18,7 @@ import pandas as pd
 import abundance as cl_count
 
 #import unbinned module
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/mcmc_modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/mcmc_modules/')
 import standard_unbinned_likelihood
 import PINOCCHIO_cat
 import pickle
@@ -41,7 +41,7 @@ cosmo = ccl.Cosmology(Omega_c = Omegam_true - 0.048254, Omega_b = 0.048254,
 
 code, likelihood, index_analysis = sys.argv
 
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/mcmc_modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/mcmc_modules/')
 if likelihood == 'full_unbinned_SSC' or likelihood == 'full_unbinned':
     import unbinned_model as ub
 elif likelihood == 'hybrid_unbinned_SSC' or likelihood == 'hybrid_garrell_unbinned_SSC':
@@ -167,7 +167,7 @@ if mcmc==False:
     ww = SSC_contribution(Omega_c_true + Omega_b_true, sigma8_true)
     Om = np.linspace(0.2, .5, 1000)
     s8 = np.linspace(0.6, 1, 35)
-    name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/SSC_contribution/SSC_paper/{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
+    name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/SSC_contribution/SSC_paper/{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
     Om_tab = True
     if Om_tab == True:
         res = []
@@ -190,5 +190,5 @@ else:
     sampler = emcee.EnsembleSampler(nwalker, ndim, loglikelihood,)
     sampler.run_mcmc(pos, 50, progress=True);
     flat_samples = sampler.get_chain(discard=0, thin=1, flat=True)
-    name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/SSC_contribution/SSC/mcmc_{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
+    name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/SSC_contribution/SSC/mcmc_{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
     save_pickle(flat_samples, name_save)

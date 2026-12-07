@@ -137,7 +137,7 @@ ww = SSC_contribution(Omega_c_true + Omega_b_true, sigma8_true)
 Om = np.linspace(0.2, .5, 1000)
 s8 = np.linspace(0.6, 1, 35)
 print(likelihood)
-name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/SSC_contribution/SSC_paper/{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
+name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/SSC_contribution/SSC_paper/{likelihood}_cat={cat}_sample_{analysis_name}.pkl'
 Om_tab = True
 if Om_tab == True:
     res = []

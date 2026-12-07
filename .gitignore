@@ -1,0 +1,10 @@
+# Files that are NOT pushed to the repository.
+
+# --- generated automatically ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# --- job logs (cluster runs) ---
+*.log

@@ -19,7 +19,7 @@ import pandas as pd
 import abundance as cl_count
 
 #import unbinned module
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/mcmc_modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/mcmc_modules/')
 import standard_unbinned_likelihood
 import PINOCCHIO_cat
 import pickle
@@ -40,7 +40,7 @@ cosmo = ccl.Cosmology(Omega_c = Omegam_true - Omega_b_true, Omega_b = Omega_b_tr
 
 code, index_analysis = sys.argv
 
-sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/mcmc_modules/')
+sys.path.append('/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/mcmc_modules/')
 
 likelihood = analysis.analysis_unbinned['likelihood'][int(index_analysis)]
 analysis_name = analysis.analysis_unbinned['analysis_name'][int(index_analysis)]
@@ -190,5 +190,5 @@ print(loglikelihood([Omega_c_true + Omega_b_true, sigma8_true]))
 sampler = emcee.EnsembleSampler(nwalker, ndim, loglikelihood,)
 sampler.run_mcmc(pos, 200, progress=True);
 flat_samples = sampler.get_chain(discard=0, thin=1, flat=True)
-name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/SSC_contribution/SSC_mcmc/mcmc_{likelihood}_sample_{analysis_name}.pkl'
+name_save = f'/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/SSC_contribution/SSC_mcmc/mcmc_{likelihood}_sample_{analysis_name}.pkl'
 save_pickle(flat_samples, name_save)

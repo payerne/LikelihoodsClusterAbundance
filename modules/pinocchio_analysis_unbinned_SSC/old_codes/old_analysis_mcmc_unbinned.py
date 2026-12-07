@@ -1,7 +1,7 @@
 analysis = {}
 
 #full
-wheretosave = '/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/notebooks/Unbinned_likelihood_with_SSC/manuscript/'
+wheretosave = '/pbs/throng/lsst/users/cpayerne/LikelihoodsClusterAbundance/Hybrid_likelihood_with_SSC/manuscript/'
 #binned
 redshift_bins = [0.2, 1.2]
 logm_bins =  [14.2, 15.6]
