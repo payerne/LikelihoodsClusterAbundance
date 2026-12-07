@@ -17,7 +17,7 @@ LikelihoodsClusterAbundance/
     └── jobs/                                    # job files
 ```
 
-Each project carries its own copy of the python modules it uses (`modules/`), so the projects are independent.
+Each project carries its own copy of the python modules it uses (`modules/`), so the projects are independent. tbd
 
 ## Projects
 
